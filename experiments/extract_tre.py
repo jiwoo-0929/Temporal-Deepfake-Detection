@@ -1,8 +1,8 @@
 """Batched TRE feature extraction (semantics-preserving port of src.data).
 
-Modes: default = paper-faithful z_t replay (TRE ~ float residue).
---fresh = reconstruct with pre-drawn COMMON noise eps shared across prefixes
-(real TRE signal; forward UNet pass skipped).
+Modes: default = recorded z_t replay. --fresh shares one random noise
+sequence across prefixes. --eta0 uses a deterministic DDIM path after
+sampling the initial VAE latent. Use a separate --out per model and mode.
 
 List lines: <abs_image_path>\t<label:real|fake>
 """
@@ -19,10 +19,10 @@ from src.data.inversion import forward_step, get_variance, reverse_step
 DEVICE = torch.device("cuda:0")
 T = 20
 
-def load_pipe():
+def load_pipe(model_id=config.SD_MODEL_ID):
     from diffusers import DDIMScheduler, StableDiffusionPipeline
     pipe = StableDiffusionPipeline.from_pretrained(
-        "CompVis/stable-diffusion-v1-4", safety_checker=None, requires_safety_checker=False)
+        model_id, safety_checker=None, requires_safety_checker=False)
     pipe = pipe.to(DEVICE)
     pipe.scheduler = DDIMScheduler.from_config(pipe.scheduler.config)
     pipe.scheduler.set_timesteps(T)
@@ -149,8 +149,11 @@ def main():
     ap.add_argument("--batch", type=int, default=48)
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--nshards", type=int, default=1)
-    ap.add_argument("--fresh", action="store_true")
-    ap.add_argument("--eta0", action="store_true")
+    ap.add_argument("--model", default=config.SD_MODEL_ID,
+                    help="Stable Diffusion inverter (default: SD_MODEL_ID or CompVis/stable-diffusion-v1-4)")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--fresh", action="store_true")
+    mode.add_argument("--eta0", action="store_true")
     args = ap.parse_args()
 
     items = [l.strip().split("\t") for l in open(args.list) if l.strip()]
@@ -165,7 +168,8 @@ def main():
             todo.append((p, lbl, dst))
     print(f"total {len(items)}, shard {args.shard}/{args.nshards}, remaining {len(todo)}, fresh={args.fresh}", flush=True)
 
-    pipe = load_pipe()
+    print(f"model={args.model}, eta0={args.eta0}", flush=True)
+    pipe = load_pipe(args.model)
     tf = transforms.Compose([transforms.Resize((256, 256)), transforms.ToTensor()])
     uncond_full = encode_uncond(pipe, args.batch)
     t0 = time.time(); done = 0
