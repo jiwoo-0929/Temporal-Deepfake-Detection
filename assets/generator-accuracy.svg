@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="490" viewBox="0 0 840 490">
+<title>GenImage accuracy with one or two Stable Diffusion inverters</title>
+<rect width="840" height="490" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" font-size="18">
+<text x="22" y="36" fill="#132B43" font-size="23" font-weight="700" text-anchor="start">GenImage  /  Accuracy (%)</text>
+<circle cx="487.00" cy="29" r="6" fill="#005A9C"/>
+<text x="503" y="36" fill="#005A9C" font-size="18" font-weight="700" text-anchor="start">SD 1.4</text>
+<path d="M626.00 22l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="642" y="36" fill="#AC4100" font-size="18" font-weight="700" text-anchor="start">SD 1.4 + SD 1.5</text>
+<rect x="12" y="92" width="816" height="129" rx="5" fill="#EEF5FB"/>
+<path d="M187.0 92V441" stroke="#D2DDE7"/>
+<text x="187.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">30</text>
+<path d="M261.0 92V441" stroke="#D2DDE7"/>
+<text x="261.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">40</text>
+<path d="M335.0 92V441" stroke="#65778A" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="335.0" y="79" fill="#45576B" font-size="16" font-weight="700" text-anchor="middle">50</text>
+<path d="M409.0 92V441" stroke="#D2DDE7"/>
+<text x="409.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">60</text>
+<path d="M483.0 92V441" stroke="#D2DDE7"/>
+<text x="483.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">70</text>
+<path d="M557.0 92V441" stroke="#D2DDE7"/>
+<text x="557.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">80</text>
+<path d="M631.0 92V441" stroke="#D2DDE7"/>
+<text x="631.0" y="79" fill="#45576B" font-size="16" font-weight="400" text-anchor="middle">90</text>
+<text x="697" y="79" fill="#005A9C" font-size="16" font-weight="700" text-anchor="middle">1 model</text>
+<text x="783" y="79" fill="#AC4100" font-size="16" font-weight="700" text-anchor="middle">2 models</text>
+<text x="22" y="120" fill="#132B43" font-size="18" font-weight="700" text-anchor="start">SD 1.4</text>
+<circle cx="545.90" cy="109" r="6" fill="#005A9C"/>
+<text x="697" y="120" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">78.50</text>
+<path d="M551.67 112l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="120" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">79.28</text>
+<text x="22" y="163" fill="#132B43" font-size="18" font-weight="700" text-anchor="start">SD 1.5</text>
+<circle cx="551.38" cy="152" r="6" fill="#005A9C"/>
+<text x="697" y="163" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">79.24</text>
+<path d="M550.78 155l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="163" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">79.16</text>
+<text x="22" y="206" fill="#132B43" font-size="18" font-weight="700" text-anchor="start">Wukong</text>
+<circle cx="546.12" cy="195" r="6" fill="#005A9C"/>
+<text x="697" y="206" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">78.53</text>
+<path d="M543.53 198l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="206" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">78.18</text>
+<text x="22" y="253" fill="#132B43" font-size="18" font-weight="400" text-anchor="start">Midjourney</text>
+<circle cx="370.15" cy="242" r="6" fill="#005A9C"/>
+<text x="697" y="253" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">54.75</text>
+<path d="M374.15 245l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="253" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">55.29</text>
+<text x="22" y="296" fill="#132B43" font-size="18" font-weight="400" text-anchor="start">VQDM</text>
+<circle cx="359.35" cy="285" r="6" fill="#005A9C"/>
+<text x="697" y="296" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">53.29</text>
+<path d="M378.88 288l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="296" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">55.93</text>
+<text x="22" y="339" fill="#132B43" font-size="18" font-weight="400" text-anchor="start">ADM</text>
+<circle cx="339.81" cy="328" r="6" fill="#005A9C"/>
+<text x="697" y="339" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">50.65</text>
+<path d="M356.39 331l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="339" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">52.89</text>
+<text x="22" y="382" fill="#132B43" font-size="18" font-weight="400" text-anchor="start">GLIDE</text>
+<circle cx="328.56" cy="371" r="6" fill="#005A9C"/>
+<text x="697" y="382" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">49.13</text>
+<path d="M363.34 374l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="382" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">53.83</text>
+<text x="22" y="425" fill="#132B43" font-size="18" font-weight="400" text-anchor="start">BigGAN</text>
+<circle cx="259.30" cy="414" r="6" fill="#005A9C"/>
+<text x="697" y="425" fill="#005A9C" font-size="18" font-weight="700" text-anchor="middle">39.77</text>
+<path d="M301.55 417l7 7 -7 7 -7 -7z" fill="#AC4100"/>
+<text x="783" y="425" fill="#AC4100" font-size="18" font-weight="700" text-anchor="middle">45.48</text>
+<text x="22" y="470" fill="#45576B" font-size="16" font-weight="400" text-anchor="start">Shaded rows: SD family      /      Dashed line: 50%      /      100,000 test images per run</text>
+</g>
+</svg>
